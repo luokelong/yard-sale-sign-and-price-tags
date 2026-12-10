@@ -8,7 +8,7 @@ Create bold, street-readable yard sale directional signs and ready-to-cut price 
 - **50-Foot Street Readability** — Poster mode pairs auto-scaled uppercase headlines (**Yard Sale**, **Garage Sale**, **Estate Sale**, or any custom title) with a massive solid vector directional arrow (**Left**, **Right**, **Up**, or **None**), bold **Address**, **Dates & Time**, and an optional **Highlight Note**.
 - **Landscape & Portrait Poster Orientation** — Print wide horizontal street signs (**Landscape**, default) for maximum visibility from passing cars, or switch to **Portrait** for bulletin boards and vertical posts.
 - **Evenly Distributed Cut-Out Price Tags** — Enter comma-separated prices (such as `$1, $2, $5, $10, $20, Blank`) and automatically fill all **12-up (3 × 4)** or **24-up (4 × 6)** slots evenly in grouped blocks—complete with dashed scissor cut lines, circular hole-punch guides, and clean write-in baselines for `Blank` tags.
-- **Curated Print Themes (Free & Pro)** — Choose ultra-bold ink-saving black-and-white graphics for neon poster paper, high-visibility red-and-yellow street signage, or rustic serif craft market borders, with free live previews of every Pro style.
+- **Curated Print Themes (Free & Pro)** — Choose ultra-bold ink-saving black-and-white graphics for neon poster paper, high-visibility red-and-yellow street signage, rustic serif craft market borders, or sleek deep-teal-and-amber modern styling—with free live previews of every Pro theme.
 - **US Letter & A4 Ready** — Built with exact physical dimensions and a 36 pt (0.5 in) safe print margin so borders and cut lines never clip on home printers.
 - **100% Vector PDF Output** — Crisp, infinitely scalable vector lines, arrows, and typography at any printer DPI, with automatic clean PDF filenames.
 - **Auto-Saved Browser Drafts** — Your poster details, price list, density, orientation, paper size, and theme stay automatically saved in your browser and restore when you reload or return—no sign-in required.
@@ -23,6 +23,7 @@ Create bold, street-readable yard sale directional signs and ready-to-cut price 
 | **Ink Saver** | Free | Ultra-bold black typography and arrows on pure white with zero heavy ink fills | Printing onto bright neon yellow, green, or pink cardstock while conserving home printer ink |
 | **Bright Alert** | Pro | Signal red headline banners, canary yellow highlight blocks, and bold black arrows and prices | Maximum street visibility on plain white paper or cardstock |
 | **Craft Market** | Pro | Warm ivory background, rustic espresso-and-barn-red double-frame borders, and classic serif type | Estate sales, vintage markets, craft booths, and boutique yard sales |
+| **Modern Teal** | Pro | Deep teal header banner, warm amber accent stripe, and crisp high-contrast white body | Clean modern neighborhood signage and ink-conscious white price tags |
 
 > All **Pro** themes can be previewed freely in real time before upgrading. Free-tier downloads using the **Ink Saver** theme include a subtle centered `PrintReadyTool.com` footer credit; Pro members and Pro themes export completely watermark-free.
 
@@ -69,7 +70,7 @@ Include the word `Blank` (or `-`) anywhere in your comma-separated price list. T
 Choose **Ink Saver** (Free). It prints ultra-bold pure black lettering, borders, and solid arrows with zero background color fills, letting bright neon yellow, green, or orange paper do the eye-catching work while saving ink.
 
 ### Can I preview Pro themes before upgrading?
-Yes. You can freely preview **Bright Alert** and **Craft Market** in both Poster and Price Tags modes before deciding to download with Pro access.
+Yes. You can freely preview **Bright Alert**, **Craft Market**, and **Modern Teal** in both Poster and Price Tags modes before deciding to download with Pro access.
 
 ### Does the printed PDF include a watermark?
 Free-tier downloads using the free **Ink Saver** theme include a small, non-intrusive `PrintReadyTool.com` credit centered in the bottom margin—safely outside your poster border and cut-out tag grid. Pro users and Pro themes never have a watermark.

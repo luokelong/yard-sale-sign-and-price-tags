@@ -17,7 +17,7 @@ export interface PaperConfig {
   marginPt: number;
 }
 
-export type ThemeId = 'ink-saver' | 'bright-alert' | 'craft-market';
+export type ThemeId = 'ink-saver' | 'bright-alert' | 'craft-market' | 'modern-teal';
 
 export interface ThemeOption {
   id: ThemeId;

@@ -33,6 +33,13 @@ export const THEME_OPTIONS: ThemeOption[] = [
     isPro: true,
     swatchClasses: ['bg-[#FAF6EF]', 'bg-[#2C1E16]', 'bg-[#9E3B2E]'],
   },
+  {
+    id: 'modern-teal',
+    name: 'Modern Teal',
+    description: 'Deep teal header with crisp white & amber accent',
+    isPro: true,
+    swatchClasses: ['bg-[#0F4C5C]', 'bg-[#FFFFFF]', 'bg-[#E09F3E]'],
+  },
 ];
 
 interface ThemeVectorPalette {
@@ -40,6 +47,7 @@ interface ThemeVectorPalette {
   outerStroke: string;
   innerStroke: string | null;
   bannerFill: string | null;
+  bannerAccentFill: string | null;
   headlineFill: string;
   dividerStroke: string;
   detailsBandFill: string | null;
@@ -64,6 +72,7 @@ const THEME_PALETTES: Record<ThemeId, ThemeVectorPalette> = {
     outerStroke: '#000000',
     innerStroke: null,
     bannerFill: null,
+    bannerAccentFill: null,
     headlineFill: '#000000',
     dividerStroke: '#000000',
     detailsBandFill: null,
@@ -86,6 +95,7 @@ const THEME_PALETTES: Record<ThemeId, ThemeVectorPalette> = {
     outerStroke: '#111111',
     innerStroke: null,
     bannerFill: '#D92027',
+    bannerAccentFill: null,
     headlineFill: '#FFFFFF',
     dividerStroke: '#111111',
     detailsBandFill: '#FFD426',
@@ -108,6 +118,7 @@ const THEME_PALETTES: Record<ThemeId, ThemeVectorPalette> = {
     outerStroke: '#2C1E16',
     innerStroke: '#9E3B2E',
     bannerFill: null,
+    bannerAccentFill: null,
     headlineFill: '#2C1E16',
     dividerStroke: '#9E3B2E',
     detailsBandFill: null,
@@ -124,6 +135,29 @@ const THEME_PALETTES: Record<ThemeId, ThemeVectorPalette> = {
     tagBlankLineStroke: '#9E3B2E',
     displayFont: '"Times", Georgia, serif',
     bodyFont: '"Times", Georgia, serif',
+  },
+  'modern-teal': {
+    pageFill: '#FFFFFF',
+    outerStroke: '#0F4C5C',
+    innerStroke: null,
+    bannerFill: '#0F4C5C',
+    bannerAccentFill: '#E09F3E',
+    headlineFill: '#FFFFFF',
+    dividerStroke: '#0F4C5C',
+    detailsBandFill: null,
+    addressFill: '#0F4C5C',
+    dateTimeFill: '#163842',
+    noteFill: '#4A656E',
+    arrowFill: '#0F4C5C',
+    cutLineStroke: '#64748B',
+    holeFill: '#FFFFFF',
+    holeStroke: '#0F4C5C',
+    tagBandFill: '#0F4C5C',
+    tagBandAccent: '#E09F3E',
+    tagPriceFill: '#0F4C5C',
+    tagBlankLineStroke: '#0F4C5C',
+    displayFont: '"Helvetica", Arial, sans-serif',
+    bodyFont: '"Helvetica", Arial, sans-serif',
   },
 };
 
@@ -421,7 +455,7 @@ export function YardSaleCanvas({
 
     return (
       <g>
-        {/* Bright Alert top red banner block */}
+        {/* Top Header Banner Block (Bright Alert / Modern Teal) */}
         {palette.bannerFill ? (
           <rect
             x={innerX}
@@ -429,6 +463,17 @@ export function YardSaleCanvas({
             width={innerW}
             height={headlineZoneH}
             fill={palette.bannerFill}
+          />
+        ) : null}
+
+        {/* Optional Banner Accent Stripe (Modern Teal) */}
+        {palette.bannerAccentFill ? (
+          <rect
+            x={innerX}
+            y={headlineTopY + headlineZoneH - 5}
+            width={innerW}
+            height={5}
+            fill={palette.bannerAccentFill}
           />
         ) : null}
 
@@ -563,10 +608,9 @@ export function YardSaleCanvas({
           const cellCenterX = cellX + cellW / 2;
           const holeCy = cellY + holeOffsetY;
 
-          const priceZoneTop =
-            themeId === 'bright-alert'
-              ? cellY + tagInset + bandHeight
-              : holeCy + holeR + (is24Up ? 6 : 10);
+          const priceZoneTop = palette.tagBandFill
+            ? cellY + tagInset + bandHeight
+            : holeCy + holeR + (is24Up ? 6 : 10);
           const priceZoneBottom = cellY + cellH - tagInset;
           const priceCenterY = (priceZoneTop + priceZoneBottom) / 2;
 
