@@ -1,3 +1,5 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
 # Yard Sale Sign & Printable Price Tags Generator
 
 Create bold, street-readable yard sale directional signs and ready-to-cut price tag sheets in seconds—right from your browser with no design software needed. **Yard Sale Sign & Printable Price Tags Generator** switches seamlessly between **Directional Poster** and **Price Tags Sheet** modes, updates in real time, and exports 100% vector PDFs built for sharp printing on white or neon cardstock.
